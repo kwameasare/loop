@@ -32,9 +32,6 @@ out mark and paged on-call from the same workflow.
 | Checked at (UTC) | Cloud | Region | Mark | Run | Commit |
 |------------------|-------|--------|------|-----|--------|
 <!-- CLOUD_PROOF_HISTORY:BEGIN -->
-| 2026-11-26T05:24:17Z | `aws` | `na-east` | RED | [run](https://github.com/kwameasare/loop/actions/runs/45761261241) | `7d230399d8e3` |
-| 2026-11-26T05:24:12Z | `azure` | `eu-west` | RED | [run](https://github.com/kwameasare/loop/actions/runs/45761261241) | `7d230399d8e3` |
-| 2026-11-26T05:24:23Z | `gcp` | `apac-sg` | RED | [run](https://github.com/kwameasare/loop/actions/runs/45761261241) | `7d230399d8e3` |
 | 2026-11-27T05:24:26Z | `aws` | `na-east` | RED | [run](https://github.com/kwameasare/loop/actions/runs/45945528408) | `9bd98731af72` |
 | 2026-11-27T05:24:36Z | `azure` | `eu-west` | RED | [run](https://github.com/kwameasare/loop/actions/runs/45945528408) | `9bd98731af72` |
 | 2026-11-27T05:24:23Z | `gcp` | `apac-sg` | RED | [run](https://github.com/kwameasare/loop/actions/runs/45945528408) | `9bd98731af72` |
@@ -74,6 +71,9 @@ out mark and paged on-call from the same workflow.
 | 2026-12-09T19:05:39Z | `aws` | `na-east` | RED | [run](https://github.com/kwameasare/loop/actions/runs/48381511914) | `229f12633017` |
 | 2026-12-09T19:05:25Z | `azure` | `eu-west` | RED | [run](https://github.com/kwameasare/loop/actions/runs/48381511914) | `229f12633017` |
 | 2026-12-09T19:05:34Z | `gcp` | `apac-sg` | RED | [run](https://github.com/kwameasare/loop/actions/runs/48381511914) | `229f12633017` |
+| 2026-12-10T20:59:36Z | `aws` | `na-east` | RED | [run](https://github.com/kwameasare/loop/actions/runs/48646045174) | `7c007bfa3495` |
+| 2026-12-10T20:59:37Z | `azure` | `eu-west` | RED | [run](https://github.com/kwameasare/loop/actions/runs/48646045174) | `7c007bfa3495` |
+| 2026-12-10T20:59:36Z | `gcp` | `apac-sg` | RED | [run](https://github.com/kwameasare/loop/actions/runs/48646045174) | `7c007bfa3495` |
 <!-- CLOUD_PROOF_HISTORY:END -->
 
 ## Evidence sources
